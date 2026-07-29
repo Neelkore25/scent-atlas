@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library — The Scent Atlas</title>
+<meta name="description" content="A searchable database of fragrance raw materials — citrus to attar — each with origin, longevity, projection, and blending partners.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="brand">The Scent Atlas <span class="mark">Encyclopedia</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="atlas.html">Atlas</a></li>
+      <li><a href="library.html" class="active">Library</a></li>
+      <li><a href="compose.html">Compose</a></li>
+      <li><a href="journal.html">Field Log</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top:64px; padding-bottom:24px;">
+    <p class="eyebrow reveal">Reference</p>
+    <h1 class="reveal" style="font-size:clamp(2rem,4vw,2.8rem); font-style:italic; margin-top:12px;">The ingredient library</h1>
+    <p class="lead reveal" style="margin-top:14px; max-width:60ch; color:var(--text-dim); font-style:normal;">Nearly a hundred raw materials — citrus peels to traditional attars — each with origin, extraction method, longevity, and blending partners. Search by name, or filter by family and pyramid position.</p>
+  </section>
+
+  <section class="wrap" style="padding-top:8px;">
+    <input type="text" class="search" placeholder="Search by name, aroma, or family…" data-search>
+
+    <div class="filterbar" data-layerbar>
+      <button class="active" data-layer="all">All layers</button>
+      <button data-layer="top">Top notes</button>
+      <button data-layer="heart">Heart notes</button>
+      <button data-layer="base">Base notes</button>
+      <button data-layer="attar">Attars</button>
+    </div>
+
+    <div class="filterbar" data-filterbar>
+      <button class="active" data-family="all">All families</button>
+      <button data-family="citrus">Citrus</button>
+      <button data-family="floral">Floral</button>
+      <button data-family="fruity">Fruity</button>
+      <button data-family="green">Green</button>
+      <button data-family="aquatic">Aquatic</button>
+      <button data-family="aromatic">Aromatic</button>
+      <button data-family="woody">Woody</button>
+      <button data-family="oriental">Oriental / Amber</button>
+      <button data-family="gourmand">Gourmand</button>
+      <button data-family="leather">Leather</button>
+      <button data-family="powdery">Powdery</button>
+      <button data-family="smoky">Smoky</button>
+      <button data-family="resinous">Resinous</button>
+      <button data-family="spicy">Spicy</button>
+      <button data-family="earthy">Earthy</button>
+      <button data-family="animalic">Animalic</button>
+    </div>
+
+    <p class="result-count" data-result-count></p>
+    <div class="grid" data-library-grid></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>THE SCENT ATLAS — an educational reference, not a retailer.</p>
+    <p><a href="index.html">← back home</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

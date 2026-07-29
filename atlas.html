@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas — The Scent Atlas</title>
+<meta name="description" content="A complete fragrance reference: notes, concentrations, terminology, and every fragrance family explained.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="brand">The Scent Atlas <span class="mark">Encyclopedia</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="atlas.html" class="active">Atlas</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="compose.html">Compose</a></li>
+      <li><a href="journal.html">Field Log</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top:64px; padding-bottom:32px;">
+    <p class="eyebrow reveal">The complete reference</p>
+    <h1 class="reveal" style="font-size:clamp(2.2rem,4.6vw,3.2rem); font-style:italic; margin-top:12px; max-width:20ch;">How fragrance works, from raw material to memory.</h1>
+    <p class="lead reveal" style="margin-top:16px; max-width:60ch; color:var(--text-dim);">This page collects the vocabulary and structure behind every entry in the Library — what a note is, how strength is measured, and how the nineteen fragrance families differ from one another.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Foundations</p>
+      <h2>What a fragrance note is</h2>
+      <p>A "note" is a single raw material, or a built accord standing in for one, placed at a position in the perfume pyramid based on how quickly it evaporates. Top notes are the lightest, most volatile molecules; base notes are the heaviest and slowest to release. Most fragrances are constructed, not discovered — a perfumer chooses materials the way a composer chooses instruments, balancing weight, character, and how they interact with skin chemistry over time.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Concentration</p>
+      <h2>Reading a bottle: EDT, EDP, Parfum, and more</h2>
+      <p>The word after the fragrance name describes how much aromatic oil is diluted in alcohol and water — which affects strength, longevity, and price, not necessarily quality.</p>
+    </div>
+    <div class="glossary reveal">
+      <div class="gloss-card"><h4>Parfum / Extrait</h4><p>15–40% aromatic oil. The most concentrated, longest-lasting, and typically most expensive form.</p></div>
+      <div class="gloss-card"><h4>Eau de Parfum (EDP)</h4><p>10–20% aromatic oil. The most common modern concentration, balancing longevity and cost.</p></div>
+      <div class="gloss-card"><h4>Eau de Toilette (EDT)</h4><p>5–15% aromatic oil. Lighter and fresher, often reformulated from an EDP with brighter top notes.</p></div>
+      <div class="gloss-card"><h4>Eau de Cologne (EDC)</h4><p>2–4% aromatic oil. Very light and short-lived, historically built around citrus.</p></div>
+      <div class="gloss-card"><h4>Attar / Ruh</h4><p>A traditional oil-based, alcohol-free concentration, often distilled directly into a sandalwood base.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Vocabulary</p>
+      <h2>Terms used throughout this Atlas</h2>
+    </div>
+    <div class="glossary reveal">
+      <div class="gloss-card"><h4>Longevity</h4><p>How long a material or composition remains detectable on skin, from under two hours to over twelve.</p></div>
+      <div class="gloss-card"><h4>Projection</h4><p>How far a scent radiates from the skin — sometimes called "throw."</p></div>
+      <div class="gloss-card"><h4>Sillage</h4><p>French for "wake" — the trail a fragrance leaves as a person moves through a space.</p></div>
+      <div class="gloss-card"><h4>Volatility</h4><p>How quickly a material evaporates; the property that determines its place in the pyramid.</p></div>
+      <div class="gloss-card"><h4>Fixative</h4><p>A slow-evaporating base material — resin, wood, or musk — that anchors lighter notes and slows their evaporation.</p></div>
+      <div class="gloss-card"><h4>Natural vs. Synthetic</h4><p>Natural materials are extracted from plants or (rarely) animals; synthetics are built in a lab. Most modern fragrances blend both — synthetics often provide consistency, safety, and effects no natural material can achieve.</p></div>
+      <div class="gloss-card"><h4>Layering</h4><p>Wearing two or more fragrances together, or reapplying different concentrations, to build a composite scent.</p></div>
+      <div class="gloss-card"><h4>Seasonal Usage</h4><p>Lighter, citrus- and aquatic-led compositions tend to suit heat; warm woods, ambers, and gourmands read better in cold weather.</p></div>
+      <div class="gloss-card"><h4>Gender-Neutral Fragrance</h4><p>Marketing categories, not chemistry — any material or family can be worn by anyone; "masculine" and "feminine" are cultural conventions, not properties of molecules.</p></div>
+      <div class="gloss-card"><h4>Perfume Pyramid</h4><p>The three-tier structure — top, heart, base — used to describe how a composition unfolds over time.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Nineteen families</p>
+      <h2>Fragrance families, explained</h2>
+      <p>Every fragrance can be broadly classified into one or more of these families based on its dominant character, materials, and performance.</p>
+    </div>
+    <div data-families></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>THE SCENT ATLAS — an educational reference, not a retailer.</p>
+    <p><a href="index.html">← back home</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

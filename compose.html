@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compose — The Scent Atlas</title>
+<meta name="description" content="Draft a custom accord by choosing a top, heart, and base note, and see its estimated longevity and sillage.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="brand">The Scent Atlas <span class="mark">Encyclopedia</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="atlas.html">Atlas</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="compose.html" class="active">Compose</a></li>
+      <li><a href="journal.html">Field Log</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top:64px; padding-bottom:24px;">
+    <p class="eyebrow reveal">Instrument</p>
+    <h1 class="reveal" style="font-size:clamp(2rem,4vw,2.8rem); font-style:italic; margin-top:12px;">Compose an accord</h1>
+    <p class="lead reveal" style="margin-top:14px; max-width:60ch; color:var(--text-dim); font-style:normal;">Choose one ingredient per layer. The estimate is a simplified heuristic based on each material's typical longevity and projection — not a laboratory measurement.</p>
+  </section>
+
+  <section class="wrap" style="padding-top:8px;" data-compose>
+    <div class="compose-layout">
+      <div>
+        <div class="layer-picker">
+          <span class="label">Top note</span>
+          <div class="chip-row" data-chip-row="top"></div>
+        </div>
+        <div class="layer-picker">
+          <span class="label">Heart note</span>
+          <div class="chip-row" data-chip-row="heart"></div>
+        </div>
+        <div class="layer-picker">
+          <span class="label">Base note</span>
+          <div class="chip-row" data-chip-row="base"></div>
+        </div>
+
+        <div class="pyramid" data-stack style="margin-top:var(--s5);"></div>
+      </div>
+
+      <div class="result-card">
+        <p class="eyebrow" style="margin-bottom:14px;">Your draft</p>
+        <div class="name" data-result-name>Your accord</div>
+        <p class="desc" data-result-desc>Choose one ingredient from each layer to draft a custom accord.</p>
+
+        <div class="meter">
+          <div class="m-label"><span>Estimated longevity</span><span></span></div>
+          <div class="bar"><div class="fill" data-meter-longevity style="width:0%"></div></div>
+        </div>
+        <div class="meter">
+          <div class="m-label"><span>Estimated sillage</span><span></span></div>
+          <div class="bar"><div class="fill" data-meter-sillage style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>THE SCENT ATLAS — an educational reference, not a retailer.</p>
+    <p><a href="index.html">← back home</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
